@@ -29,7 +29,7 @@ wait for install then we'll want to make a directory and get into it. Commands *
 
 then type **nano docker-compose.yml** and past the config from the github page into the .yml 
 
-`version: "3.1"
+> version: "3.1"
 
 services:
   peppermint_postgres:
@@ -66,7 +66,7 @@ services:
       SECRET: 'peppermint4life'
 
 volumes:
- pgdata:`
+ pgdata:
 
 once thats complete we can go to the ip:3000 which is added into the compose file and log in! default login credentials located on the github page above. 
 
